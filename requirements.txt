@@ -1,0 +1,35 @@
+# Core Dependencies
+PyQt5>=5.15.0
+
+# Video & Audio Processing
+yt-dlp>=2024.3.0
+ffmpeg-python>=0.2.0
+
+# AI & ML (CPU-only, offline-capable)
+# Use prebuilt wheels to avoid compilation
+numpy
+scipy
+librosa>=0.10.0
+faster-whisper>=1.0.0
+
+# Optional - Face detection (lightweight, skip if not available)
+# mediapipe>=0.10.0
+# opencv-python>=4.9.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Note: FFmpeg binary harus diinstall terpisah
+# Download dari: https://www.gyan.dev/ffmpeg/builds/
+# Extract dan tambahkan ke PATH
+
+# Utilities
+tqdm==4.66.1
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Note: FFmpeg binary harus diinstall terpisah
+# Download dari: https://www.gyan.dev/ffmpeg/builds/
+# Extract dan tambahkan ke PATH
