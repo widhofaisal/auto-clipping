@@ -17,7 +17,7 @@ faster-whisper>=1.0.0
 # opencv-python>=4.9.0
 
 # Utilities
-tqdm>=4.66.0
+tqdm>=4.66.3
 python-dotenv>=1.0.0
 requests>=2.31.0
 
@@ -26,7 +26,7 @@ requests>=2.31.0
 # Extract dan tambahkan ke PATH
 
 # Utilities
-tqdm==4.66.1
+tqdm==4.66.3
 python-dotenv==1.0.0
 requests==2.31.0
 
