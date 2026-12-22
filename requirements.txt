@@ -18,7 +18,7 @@ faster-whisper>=1.0.0
 
 # Utilities
 tqdm>=4.66.0
-python-dotenv>=1.0.0
+python-dotenv>=1.2.2
 requests>=2.31.0
 
 # Note: FFmpeg binary harus diinstall terpisah
@@ -27,7 +27,7 @@ requests>=2.31.0
 
 # Utilities
 tqdm==4.66.1
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 requests==2.31.0
 
 # Note: FFmpeg binary harus diinstall terpisah
