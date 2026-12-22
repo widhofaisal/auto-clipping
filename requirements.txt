@@ -19,7 +19,7 @@ faster-whisper>=1.0.0
 # Utilities
 tqdm>=4.66.0
 python-dotenv>=1.0.0
-requests>=2.31.0
+requests>=2.33.0
 
 # Note: FFmpeg binary harus diinstall terpisah
 # Download dari: https://www.gyan.dev/ffmpeg/builds/
@@ -28,7 +28,7 @@ requests>=2.31.0
 # Utilities
 tqdm==4.66.1
 python-dotenv==1.0.0
-requests==2.31.0
+requests==2.33.0
 
 # Note: FFmpeg binary harus diinstall terpisah
 # Download dari: https://www.gyan.dev/ffmpeg/builds/
